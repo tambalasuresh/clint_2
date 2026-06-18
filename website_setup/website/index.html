@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sister Gold | 1 Gram Gold Jewellery Online</title>
+    <meta
+      name="description"
+      content="Shop Sister Gold 1 gram gold plated jewellery including chains, earrings, bangles, rings, and daily wear gift sets."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#16110c" />
+    <link rel="canonical" href="https://sistergold.example.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sister Gold | 1 Gram Gold Jewellery Online" />
+    <meta
+      property="og:description"
+      content="Elegant 1 gram gold plated jewellery for everyday style, gifting, and festive occasions."
+    />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?auto=format&fit=crop&w=1200&q=80" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "JewelryStore",
+        "name": "Sister Gold",
+        "description": "1 gram gold plated jewellery store with chains, earrings, bangles, rings, and gift-ready pieces.",
+        "url": "https://sistergold.example.com/",
+        "priceRange": "INR",
+        "sameAs": []
+      }
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Sister Gold home">
+        <span class="brand-mark">SG</span>
+        <span>
+          <strong>Sister Gold</strong>
+          <small>1 gram gold jewellery</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#collections">Collections</a>
+        <a href="#shop">Shop</a>
+        <a href="#promise">Promise</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="cart-button" id="cartOpenButton" type="button">
+        Cart <span id="cartCount">0</span>
+      </button>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">New season pieces are live</p>
+          <h1>Gold look jewellery made for everyday Indian styling.</h1>
+          <p>
+            Discover lightweight 1 gram gold plated pieces for workwear, celebrations,
+            gifting, and family functions without heavy gold pricing.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-link" href="#shop">Shop products</a>
+            <a class="secondary-link" href="#collections">Explore collections</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="signal-strip" aria-label="Store highlights">
+        <article>
+          <strong id="productCount">0+</strong>
+          <span>live designs</span>
+        </article>
+        <article>
+          <strong>1g</strong>
+          <span>gold plated finish</span>
+        </article>
+        <article>
+          <strong>Gift</strong>
+          <span>ready packaging</span>
+        </article>
+        <article>
+          <strong>COD</strong>
+          <span>order request flow</span>
+        </article>
+      </section>
+
+      <section class="section" id="collections">
+        <div class="section-heading">
+          <p class="eyebrow">Curated edits</p>
+          <h2>Collections for how customers actually buy.</h2>
+        </div>
+        <div class="collection-grid">
+          <a class="collection-card tall" href="#shop" data-category-link="Chains">
+            <span>Daily Chains</span>
+            <strong>Soft shine, low weight, easy styling.</strong>
+          </a>
+          <a class="collection-card" href="#shop" data-category-link="Earrings">
+            <span>Earrings</span>
+            <strong>Small details that finish the look.</strong>
+          </a>
+          <a class="collection-card" href="#shop" data-category-link="Bangles">
+            <span>Bangles</span>
+            <strong>Festive stacks with warm polish.</strong>
+          </a>
+          <a class="collection-card" href="#shop" data-category-link="Rings">
+            <span>Rings</span>
+            <strong>Gift-friendly statement pieces.</strong>
+          </a>
+        </div>
+      </section>
+
+      <section class="section shop-section" id="shop">
+        <div class="section-heading shop-heading">
+          <div>
+            <p class="eyebrow">Live catalogue</p>
+            <h2>Shop dynamic products from your backend.</h2>
+          </div>
+          <form class="api-form" id="apiForm">
+            <label for="apiUrl">API</label>
+            <input id="apiUrl" name="apiUrl" placeholder="http://localhost:4000" />
+            <button type="submit">Save</button>
+          </form>
+        </div>
+
+        <div class="shop-tools">
+          <label class="search-box">
+            <span>Search</span>
+            <input id="searchInput" placeholder="Search chains, rings, earrings..." />
+          </label>
+          <div class="category-tabs" id="categoryTabs" aria-label="Product categories"></div>
+        </div>
+
+        <div class="status-message" id="statusMessage">Loading products...</div>
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+
+      <section class="promise-band" id="promise">
+        <div>
+          <p class="eyebrow">The Sister Gold promise</p>
+          <h2>Built for trust before checkout.</h2>
+        </div>
+        <div class="promise-list">
+          <article>
+            <strong>Clear product details</strong>
+            <span>Every item shows price, stock, weight, category, and offer state.</span>
+          </article>
+          <article>
+            <strong>Fast order request</strong>
+            <span>Customers can add pieces to cart and send customer details to the API.</span>
+          </article>
+          <article>
+            <strong>SEO-ready structure</strong>
+            <span>Semantic HTML, meta tags, Open Graph, sitemap, robots, and schema data are included.</span>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div>
+        <strong>Sister Gold</strong>
+        <p>1 gram gold plated jewellery for daily wear, gifting, and festive shopping.</p>
+      </div>
+      <div>
+        <span>Call / WhatsApp</span>
+        <a href="tel:+919999999999">+91 99999 99999</a>
+      </div>
+      <div>
+        <span>Email</span>
+        <a href="mailto:orders@sistergold.example">orders@sistergold.example</a>
+      </div>
+    </footer>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+      <div class="cart-panel" role="dialog" aria-modal="true" aria-label="Shopping cart">
+        <div class="cart-header">
+          <h2>Your Cart</h2>
+          <button id="cartCloseButton" type="button" aria-label="Close cart">Close</button>
+        </div>
+        <div id="cartItems" class="cart-items"></div>
+        <form class="checkout-form" id="checkoutForm">
+          <h3>Customer details</h3>
+          <input name="name" placeholder="Customer name" required />
+          <input name="phone" placeholder="Phone number" required />
+          <textarea name="address" placeholder="Delivery address" rows="3" required></textarea>
+          <button type="submit">Place order request</button>
+          <p id="checkoutMessage" class="checkout-message"></p>
+        </form>
+      </div>
+    </aside>
+
+    <script src="app.js"></script>
+  </body>
+</html>
